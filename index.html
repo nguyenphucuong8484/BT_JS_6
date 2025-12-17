@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài Tập Mảng - Bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #f8f9fa; padding: 20px; }
+        .container { max-width: 800px; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        .result-area { background-color: #e9ecef; padding: 10px; border-radius: 5px; margin-top: 10px; min-height: 40px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2 class="text-center mb-4">Quản Lý Mảng Số</h2>
+
+    <div class="input-group mb-3">
+        <input type="number" id="inputNum" class="form-control" placeholder="Nhập số n">
+        <button class="btn btn-primary" type="button">Thêm số</button>
+    </div>
+    <div class="alert alert-info" id="arrayDisplay">
+        <i class="bi bi-lightbulb"></i> Danh sách mảng: [5, 5]
+    </div>
+
+    <div class="accordion" id="exerciseAccordion">
+
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1">
+                    1. Tổng số dương
+                </button>
+            </h2>
+            <div id="collapse1" class="accordion-collapse collapse" data-bs-parent="#exerciseAccordion">
+                <div class="accordion-body">
+                    <button class="btn btn-primary">Tính tổng</button>
+                    <div class="result-area">Tổng số dương: 10</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2">
+                    2. Đếm số dương
+                </button>
+            </h2>
+            <div id="collapse2" class="accordion-collapse collapse" data-bs-parent="#exerciseAccordion">
+                <div class="accordion-body">
+                    <button class="btn btn-primary">Đếm số</button>
+                    <div class="result-area">Số dương: 2</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3">
+                    3. Tìm số nhỏ nhất
+                </button>
+            </h2>
+            <div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#exerciseAccordion">
+                <div class="accordion-body">
+                    <button class="btn btn-primary">Tìm số nhỏ nhất</button>
+                    <div class="result-area">Số nhỏ nhất: 5</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4">
+                    4. Tìm số dương nhỏ nhất
+                </button>
+            </h2>
+            <div id="collapse4" class="accordion-collapse collapse" data-bs-parent="#exerciseAccordion">
+                <div class="accordion-body">
+                    <button class="btn btn-primary">Tìm số dương nhỏ nhất</button>
+                    <div class="result-area">Số dương nhỏ nhất: 5</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse5">
+                    5. Tìm số chẵn cuối cùng
+                </button>
+            </h2>
+            <div id="collapse5" class="accordion-collapse collapse" data-bs-parent="#exerciseAccordion">
+                <div class="accordion-body">
+                    <button class="btn btn-primary">Tìm số chẵn</button>
+                    <div class="result-area">Số chẵn cuối cùng: -1</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse6">
+                    6. Đổi chỗ
+                </button>
+            </h2>
+            <div id="collapse6" class="accordion-collapse collapse" data-bs-parent="#exerciseAccordion">
+                <div class="accordion-body">
+                    <div class="row g-2 mb-2">
+                        <div class="col">
+                            <input type="number" class="form-control" placeholder="Nhập vị trí 1">
+                        </div>
+                        <div class="col">
+                            <input type="number" class="form-control" placeholder="Nhập vị trí 2">
+                        </div>
+                    </div>
+                    <button class="btn btn-primary">Đổi chỗ</button>
+                    <div class="result-area">Mảng sau khi đổi: </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse7">
+                    7. Sắp xếp tăng dần
+                </button>
+            </h2>
+            <div id="collapse7" class="accordion-collapse collapse" data-bs-parent="#exerciseAccordion">
+                <div class="accordion-body">
+                    <button class="btn btn-primary">Sắp xếp</button>
+                    <div class="result-area">Mảng tăng dần: </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse8">
+                    8. Tìm số nguyên tố đầu tiên
+                </button>
+            </h2>
+            <div id="collapse8" class="accordion-collapse collapse" data-bs-parent="#exerciseAccordion">
+                <div class="accordion-body">
+                    <button class="btn btn-primary">Tìm số nguyên tố</button>
+                    <div class="result-area">Số nguyên tố đầu tiên: </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse9">
+                    9. Đếm số nguyên
+                </button>
+            </h2>
+            <div id="collapse9" class="accordion-collapse collapse" data-bs-parent="#exerciseAccordion">
+                <div class="accordion-body">
+                    <div class="input-group mb-2">
+                        <input type="number" class="form-control" placeholder="Nhập số thực">
+                        <button class="btn btn-secondary">Thêm số</button>
+                    </div>
+                    <button class="btn btn-primary">Đếm số nguyên</button>
+                    <div class="result-area">Số lượng số nguyên: </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse10">
+                    10. So sánh số lượng số âm và dương
+                </button>
+            </h2>
+            <div id="collapse10" class="accordion-collapse collapse" data-bs-parent="#exerciseAccordion">
+                <div class="accordion-body">
+                    <button class="btn btn-primary">So sánh</button>
+                    <div class="result-area">Kết quả so sánh: </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/index.js"></script>
+</body>
+</html>
